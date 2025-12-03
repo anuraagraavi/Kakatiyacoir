@@ -1,0 +1,14 @@
+/* Base styles - Tailwind is loaded via CDN in index.html */
+
+/* Prevent horizontal overflow */
+body, html {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+
